@@ -1,1 +1,1 @@
-Welcome to the MyAzureAPP wiki!
+Welcome to the MyAzureAPP wiki!!
